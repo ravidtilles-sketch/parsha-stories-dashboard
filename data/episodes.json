@@ -293,6 +293,13 @@
     ],
     "Miketz": [
       {
+        "title": "Miketz - Higher Liar",
+        "description": "<p>Yosef successfully interprets the Pharaoh's dreams and becomes the Second in Command. When his brothers come to Egypt looking for food, he decides to wait to reveal himself. </p>",
+        "release_date": "2026-12-08",
+        "url": "https://open.spotify.com/episode/4zBEQ45F0KAO4nVlNcqMDx",
+        "id": "4zBEQ45F0KAO4nVlNcqMDx"
+      },
+      {
         "title": "Miketz - A Memorable Forgetting",
         "description": "Joseph solves Pharaoh's dream",
         "release_date": "2025-12-16",
@@ -1697,5 +1704,5 @@
     "display": "Miketz",
     "shabbat_date": "2026-12-12"
   },
-  "generated_at": "2026-12-08T00:48:17.261945+00:00"
+  "generated_at": "2026-12-08T11:38:42.743467+00:00"
 }
