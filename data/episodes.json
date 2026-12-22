@@ -346,6 +346,13 @@
     ],
     "Vayechi": [
       {
+        "title": "Vayechi - Swear To Me",
+        "description": "<p>Yakov is about to die, but first he blesses children. He has Yosef make a solemn swear that Yosef lives up to. But when it's Yosef's son's turn to live up to the same promise, they meet a \"grave\" challenge. </p>",
+        "release_date": "2026-12-22",
+        "url": "https://open.spotify.com/episode/2l99nzwhtW4E2T2jCJgkqQ",
+        "id": "2l99nzwhtW4E2T2jCJgkqQ"
+      },
+      {
         "title": "Vayechi - Thank Your Pit",
         "description": "Jacob's last blessing for his family",
         "release_date": "2025-01-09",
@@ -1711,5 +1718,5 @@
     "display": "Vayechi",
     "shabbat_date": "2026-12-26"
   },
-  "generated_at": "2026-12-22T04:19:54.151306+00:00"
+  "generated_at": "2026-12-22T11:56:45.024187+00:00"
 }
