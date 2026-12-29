@@ -376,6 +376,13 @@
     ],
     "Shemot": [
       {
+        "title": "Shemot - Mo' She Mo' Problems ",
+        "description": "<p>A new book begins a new story of B'nai Yisrael enslaved by the Pharaoh and Egyptians. They cry to God for hundreds of years but it is not until Moshe is born that God begins the process of bringing the people home!</p>",
+        "release_date": "2026-12-29",
+        "url": "https://open.spotify.com/episode/31dKWfZLsyMxwMvtpbZE6w",
+        "id": "31dKWfZLsyMxwMvtpbZE6w"
+      },
+      {
         "title": "Shemot - A Thorny Situation",
         "description": "Moses and the burning bush",
         "release_date": "2026-01-06",
@@ -1718,5 +1725,5 @@
     "display": "Shemot",
     "shabbat_date": "2027-01-02"
   },
-  "generated_at": "2026-12-29T08:47:06.738861+00:00"
+  "generated_at": "2026-12-29T16:57:01.906982+00:00"
 }
